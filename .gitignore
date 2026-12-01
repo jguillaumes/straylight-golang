@@ -1,0 +1,15 @@
+# Compiled binary (root-level only)
+/straightlight-scan
+
+# Test / scratch output PNGs
+*.png
+
+# macOS
+.DS_Store
+
+# Go build cache
+*.test
+*.out
+
+# Test / sample data (not part of the repository)
+/data/
