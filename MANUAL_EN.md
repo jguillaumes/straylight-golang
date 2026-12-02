@@ -1,7 +1,7 @@
 # `straightlight-scan` User Manual
 
 Document version: 1.0  
-Software version: 0.3.0  
+Software version: 0.1.0  
 Language: British English
 
 ---
@@ -603,7 +603,7 @@ straightlight-scan --ratio 4.0 ~/Pictures/emission_nebula/
 
 ### False positives from a sensor with a high native R/B imbalance
 
-From version 0.3.0 onwards, the tool automatically compensates for the
+From version 0.1.0 onwards, the tool automatically compensates for the
 sensor's native colour imbalance by computing the per-frame background ratio
 (`bg_ratio`). If false positives persist, the `bg_ratio` value may itself be
 skewed by the contamination. In that case, increase `--ratio` slightly.

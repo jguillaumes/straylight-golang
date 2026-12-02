@@ -1,7 +1,7 @@
 # Manual de usuario de `straightlight-scan`
 
 Versión del documento: 1.0  
-Versión del software: 0.3.0  
+Versión del software: 0.1.0  
 Idioma: Castellano
 
 ---
@@ -603,7 +603,7 @@ straightlight-scan --ratio 4.0 ~/Pictures/emission_nebula/
 
 ### Falsos positivos por sensor con desequilibrio R/B elevado
 
-A partir de la versión 0.3.0, la herramienta compensa automáticamente el
+A partir de la versión 0.1.0, la herramienta compensa automáticamente el
 desequilibrio nativo del sensor calculando el ratio de fondo del fotograma
 (`bg_ratio`). Si sigue obteniendo falsos positivos, el valor de `bg_ratio`
 puede estar contaminado por la propia luz parásita. En ese caso, aumente

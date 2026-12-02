@@ -1,7 +1,7 @@
 # Manual d'usuari de `straightlight-scan`
 
 Versió del document: 1.0  
-Versió del programari: 0.3.0  
+Versió del programari: 0.1.0  
 Idioma: Català
 
 ---
@@ -599,7 +599,7 @@ straightlight-scan --ratio 4.0 ~/Pictures/emission_nebula/
 
 ### Falsos positius per sensor amb desequilibri R/B elevat
 
-A partir de la versió 0.3.0, l'eina compensa automàticament el desequilibri
+A partir de la versió 0.1.0, l'eina compensa automàticament el desequilibri
 natiu del sensor calculant el ràtio de fons del fotograma (`bg_ratio`). Si
 encara teniu falsos positius, el valor de `bg_ratio` pot estar contaminat per
 la pròpia llum paràsita. En aquest cas, augmenteu lleugerament `--ratio`.
