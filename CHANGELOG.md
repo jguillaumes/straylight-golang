@@ -7,6 +7,12 @@ This project uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.1.1] — 2026-12-04
+
+### Changed
+
+- Renamed the executable from `straightlight-scan` to `straylight-scan` to match the project name.
+
 ## [0.1.0] — 2026-12-02
 
 Initial release. Go port of the Python `straightlight-scan` reference

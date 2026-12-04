@@ -1,4 +1,4 @@
-// straightlight-scan scans FITS frames and camera raw files for red/orange stray-light contamination.
+// straylight-scan scans FITS frames and camera raw files for red/orange stray-light contamination.
 package main
 
 import (
@@ -37,7 +37,7 @@ func main() {
 
 	args := flag.Args()
 	if len(args) == 0 {
-		fmt.Fprintln(os.Stderr, "Usage: straightlight-scan [options] FILE_OR_DIR [...]")
+		fmt.Fprintln(os.Stderr, "Usage: straylight-scan [options] FILE_OR_DIR [...]")
 		fmt.Fprintln(os.Stderr, "Supported formats: FITS (.fits/.fit/.fts), Canon/Nikon/Sony/Fuji/Olympus/Panasonic raw (.cr2/.cr3/.nef/.arw/.raf/.orf/.rw2/.dng)")
 		flag.PrintDefaults()
 		os.Exit(1)
